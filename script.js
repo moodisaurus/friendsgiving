@@ -6,7 +6,7 @@ const questions = [
     "There's only one bed! Who would you rather share a bed with?",
     "Who would get cancelled on twitter?",
     "If you locked both of them in a room who would come out crying first?",
-    "Who would be the worst roommate?",
+    "Who would be a worse roommate?",
     "Who would survive longer on a deserted island?",
     "Who would get promoted faster while working at mcDonald's?",
     "Who could actually survive a corporate 9 to 5?",
@@ -14,9 +14,16 @@ const questions = [
     "If both characters begged for money who would you give it to?",
     "Who would you trust more to babysit your kids?",
     "Who would throw a better party?",
-    "Who would you trust more with your drink at a bar?",
-    "Who would make a better husband/wife?"
-
+    "Who would you trust to watch your drink at a bar?",
+    "Who would make a better husband/wife?",
+    "Who has a better smile?",
+    "Who is more likely to win the lottery?",
+    "Who is funnier?",
+    "Who puts the nightmare in the nightmare blunt rotation?",
+    "Who would win in a soccer match?",
+    "Fuck Marry Kill - who would you rather fuck?",
+    "Fuck Marry Kill - who would you rather marry?",
+    "Fuck Marry Kill - who would you rather kill?"
 ]
 
 const characters = [
