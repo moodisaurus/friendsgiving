@@ -21,6 +21,7 @@ const questions = [
     "Who is funnier?",
     "Who puts the nightmare in the nightmare blunt rotation?",
     "Who would win in a soccer match?",
+    "Who would you trust as your desinated driver?",
     "Fuck Marry Kill - who would you rather fuck?",
     "Fuck Marry Kill - who would you rather marry?",
     "Fuck Marry Kill - who would you rather kill?"
